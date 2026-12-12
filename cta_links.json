@@ -1,0 +1,51 @@
+{
+  "brand": "PuraPrueba",
+  "handle": "@purapruebaoficial",
+  "hub_url": "https://ppura649-crypto.github.io/enlaces/",
+  "socials": {
+    "instagram": "https://www.instagram.com/purapruebaoficial/",
+    "tiktok": "https://www.tiktok.com/@purapruebaoficial",
+    "youtube": "https://www.youtube.com/@purapruebaoficial",
+    "facebook": "https://www.facebook.com/purapruebaoficial"
+  },
+  "items": [
+    {
+      "keyword": "NOMAD",
+      "aliases": ["nomad", "project nomad", "apagon", "offline", "wikipedia", "link", "enlace", "github", "repo"],
+      "title": "Project NOMAD · Biblioteca Offline de Supervivencia",
+      "repo": "Crosstalk-Solutions/project-nomad",
+      "github_url": "https://github.com/Crosstalk-Solutions/project-nomad",
+      "badge": "★ 43.5k · Apache-2.0 · Gratis",
+      "platforms": "Linux · Windows (WSL2)",
+      "accent": "#FBBF24",
+      "summary": "Convierte tu PC en un servidor sin internet con Wikipedia completa, mapas de tu ciudad, biblioteca médica de primeros auxilios, purificación de agua e IA local.",
+      "dm_text": "¡Hola! Aquí tienes el enlace oficial y 100 % gratuito de Project NOMAD en GitHub ⚡\n\n👉 https://github.com/Crosstalk-Solutions/project-nomad\n\nFunciona en Linux y Windows (WSL2). Recuerda descargar los paquetes .zim antes de cualquier apagón. ¡Guarda este mensaje!",
+      "ig_public_replies": [
+        "¡Listo! Ya te envié el enlace oficial de Project NOMAD por mensaje privado ⚡📩",
+        "¡Enviado! Revisa tus mensajes privados (o solicitudes) que ya tienes el link directo de GitHub 👇"
+      ],
+      "youtube_reply": "¡Aquí tienes! Búscalo gratis en GitHub como: Crosstalk-Solutions/project-nomad (recuerda descargarlo antes de cualquier caída de red). También tienes el botón directo en el enlace de nuestro perfil @purapruebaoficial ⚡",
+      "youtube_video_ids": [],
+      "status": "ready_to_publish"
+    },
+    {
+      "keyword": "PANEL",
+      "aliases": ["panel", "phonebox", "app", "link", "enlace", "nombre", "github", "repo", "descargar"],
+      "title": "PhoneBox · Panel Táctil Pro con un Celular Viejo",
+      "repo": "ersinkoc/phonebox",
+      "github_url": "https://github.com/ersinkoc/phonebox",
+      "badge": "★ 7.2k · Licencia MIT · Gratis",
+      "platforms": "Windows · Mac · Linux · Android 5+",
+      "accent": "#22E39B",
+      "summary": "Transforma cualquier celular Android guardado en el cajón en un panel de control táctil con 120+ widgets, monitor de PC y alertas de IA por USB o Wi-Fi. No está en Play Store.",
+      "dm_text": "¡Hola! Aquí tienes el enlace oficial y gratuito de PhoneBox directo en GitHub 📱⚡\n\n👉 https://github.com/ersinkoc/phonebox\n\nEntra a la sección 'Releases' para bajar el APK (ojo: no está en la Play Store). Funciona en Windows, Mac y Linux desde Android 5.",
+      "ig_public_replies": [
+        "¡Listo! Ya te mandé el enlace oficial de PhoneBox por mensaje privado 📱📩",
+        "¡Enviado! Revisa tus mensajes privados (o solicitudes) que ahí tienes el enlace directo de GitHub 🙌"
+      ],
+      "youtube_reply": "¡Aquí tienes! Búscalo gratis en GitHub como: ersinkoc/phonebox y entra a la sección Releases para bajar el APK (no está en Play Store). También te dejé el botón directo en el enlace de nuestro perfil @purapruebaoficial 🙌",
+      "youtube_video_ids": ["Xp19npbNUu8"],
+      "status": "live"
+    }
+  ]
+}
