@@ -10,6 +10,25 @@
   },
   "items": [
     {
+      "keyword": "SERVER",
+      "aliases": ["server", "servidor", "homedroid", "apk", "link", "enlace", "github", "repo", "app"],
+      "title": "Homedroid · Tu Celular Viejo como Servidor Casero Gratis",
+      "repo": "sudiptacmd/homedroid",
+      "github_url": "https://github.com/sudiptacmd/homedroid",
+      "badge": "★ 3.7k · GPL-3.0 · Sin root",
+      "platforms": "Android 9+ · Sin cuenta · Gratis",
+      "accent": "#4ADE80",
+      "summary": "Convierte cualquier celular Android guardado en un servidor casero con 5 trabajos: Netflix local (Jellyfin), Google Fotos privado (Immich), casa Wi-Fi (Home Assistant), nube USB e IA local privada.",
+      "dm_text": "¡Hola! Aquí tienes el enlace oficial y 100 % gratuito de Homedroid en GitHub ⚡📱\n\n👉 https://github.com/sudiptacmd/homedroid\n\nEntra a la sección Releases para descargar el APK universal (funciona desde Android 9, sin root ni cuenta). ¡Guarda este mensaje!",
+      "ig_public_replies": [
+        "¡Listo! Ya te envié el enlace oficial de Homedroid por mensaje privado ⚡📩",
+        "¡Enviado! Revisa tus mensajes privados (o solicitudes) que ahí tienes el link directo de GitHub 📱🙌"
+      ],
+      "youtube_reply": "¡Aquí tienes! Búscalo gratis en GitHub como: sudiptacmd/homedroid y baja el APK en la sección Releases (desde Android 9, sin root). También tienes el botón directo en el enlace de nuestro perfil @purapruebaoficial ⚡",
+      "youtube_video_ids": [],
+      "status": "ready_to_publish"
+    },
+    {
       "keyword": "NOMAD",
       "aliases": ["nomad", "project nomad", "apagon", "offline", "wikipedia", "link", "enlace", "github", "repo"],
       "title": "Project NOMAD · Biblioteca Offline de Supervivencia",
