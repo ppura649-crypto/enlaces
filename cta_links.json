@@ -10,6 +10,25 @@
   },
   "items": [
     {
+      "keyword": "JARVIS",
+      "aliases": ["jarvis", "lentes", "rayban", "ray-ban", "visionclaude", "gafas", "claude"],
+      "title": "VisionClaude · Tus Lentes Ray-Ban como Ojos y Oídos de IA",
+      "repo": "mrdulasolutions/visionclaude",
+      "github_url": "https://github.com/mrdulasolutions/visionclaude",
+      "badge": "Licencia MIT · Open Source · Gratis",
+      "platforms": "Mac (Claude Code + Xcode) · iPhone · Meta Ray-Ban",
+      "accent": "#FBBF24",
+      "summary": "Conecta tus lentes Meta Ray-Ban (o la cámara 1080p de tu iPhone) directo a Claude Code por Wi-Fi local: ve lo que miras, responde al oído, lee etiquetas y envía correos por MCP.",
+      "dm_text": "¡Hola! Aquí tienes el enlace oficial y gratuito de VisionClaude en GitHub ⚡👓\n\n👉 https://github.com/mrdulasolutions/visionclaude\n\nFunciona con Mac (Claude Code + Xcode), iPhone y lentes Meta Ray-Ban (o solo con la cámara de tu iPhone). Recuerda usarlo únicamente en tu Wi-Fi de confianza. ¡Guarda este mensaje!",
+      "ig_public_replies": [
+        "¡Listo! Ya te envié el enlace oficial de VisionClaude por mensaje privado ⚡👓",
+        "¡Enviado! Revisa tus mensajes privados (o solicitudes) que ahí tienes el link directo de GitHub 🙌"
+      ],
+      "youtube_reply": "¡Aquí tienes! Búscalo gratis en GitHub como: mrdulasolutions/visionclaude (funciona con Mac + Claude Code + Xcode + iPhone o lentes Meta Ray-Ban). También tienes el botón directo en el enlace de nuestro perfil @purapruebaoficial ⚡",
+      "youtube_video_ids": [],
+      "status": "ready_to_publish"
+    },
+    {
       "keyword": "SERVER",
       "aliases": ["server", "servidor", "homedroid", "apk", "link", "enlace", "github", "repo", "app"],
       "title": "Homedroid · Tu Celular Viejo como Servidor Casero Gratis",
